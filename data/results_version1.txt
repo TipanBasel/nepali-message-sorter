@@ -1,0 +1,99 @@
+653 training messages
+
+Practice score: 5 rounds, each time a different fifth is hidden and guessed
+  (524 families of similar messages, always hidden together)
+  words                486/653 (74.4%)
+  letters              512/653 (78.4%)
+  simplified letters   550/653 (84.2%)
+  both                 536/653 (82.1%)
+
+How sure must the model be? (practice messages, best model)
+  0.00: wrong group 55, not sure 24, of 550; unrelated messages given a group 24 of 103; balance 0.812
+  0.25: wrong group 50, not sure 34, of 550; unrelated messages given a group 20 of 103; balance 0.827
+  0.30: wrong group 44, not sure 54, of 550; unrelated messages given a group 14 of 103; balance 0.843
+  0.35: wrong group 35, not sure 78, of 550; unrelated messages given a group 11 of 103; balance 0.844
+  0.40: wrong group 31, not sure 102, of 550; unrelated messages given a group 9 of 103; balance 0.835
+  0.45: wrong group 26, not sure 132, of 550; unrelated messages given a group 6 of 103; balance 0.827
+  0.50: wrong group 12, not sure 168, of 550; unrelated messages given a group 5 of 103; balance 0.812
+
+===== english.txt, 36 messages =====
+  words                22/36 (61.1%), macro F1 0.624
+  letters              26/36 (72.2%), macro F1 0.697
+  simplified letters   23/36 (63.9%), macro F1 0.616
+  both                 26/36 (72.2%), macro F1 0.705
+The web page (simplified letters, 'not sure' below 0.35)
+  right group     17/32 (53.1%)
+  said 'not sure' 14/32 (43.8%)
+  wrong group     1/32 (3.1%)
+  unrelated messages refused 4/4 (100.0%)
+Mistakes
+  order_status -> technical: It has been ten days and nothing has arrived
+  order_status -> unknown: Could you tell me where my shoes are right now
+  order_status -> unknown: What day will the courier come
+  cancel_order -> unknown: I no longer need this item, please stop it
+  cancel_order -> unknown: Can I call off my order from this morning?
+  cancel_order -> unknown: Please don't send the blue shirt, I bought it by mistake
+  refund -> unknown: I sent the jacket back but got no money
+  payment -> unknown: I was charged twice for the same thing
+  payment -> unknown: Do you take visa cards
+  payment -> unknown: Please send me the invoice
+  account -> unknown: How do I update my email address
+  product_info -> unknown: Do you have this in black?
+  product_info -> unknown: Is it waterproof
+  product_info -> unknown: How long is the guarantee
+  talk_to_person -> unknown: Where is your office located
+
+===== first.txt, 80 messages =====
+  words                62/80 (77.5%), macro F1 0.783
+  letters              67/80 (83.8%), macro F1 0.846
+  simplified letters   65/80 (81.2%), macro F1 0.813
+  both                 68/80 (85.0%), macro F1 0.846
+The web page (simplified letters, 'not sure' below 0.35)
+  right group     52/64 (81.2%)
+  said 'not sure' 8/64 (12.5%)
+  wrong group     4/64 (6.2%)
+  unrelated messages refused 15/16 (93.8%)
+Mistakes
+  order_status -> unknown: दराजको बाकस कहिले हात पर्ला
+  order_status -> unknown: rider le address bhetena re, feri kahile aauxa
+  order_status -> cancel_order: Mero order ko update dinu na please
+  order_status -> talk_to_person: saman bujhna ghar ma ko basne, kati baje aaunuhunxa
+  payment -> account: paisa duita choti gayo mero khata bata
+  payment -> account: cod garna milxa mero thau ma
+  payment -> unknown: खल्ती कि बैंक, कुनबाट तिर्दा हुन्छ
+  payment -> unknown: pan number halera bill banaidinus na
+  technical -> unknown: checkout button le kaam garena
+  technical -> unknown: भाषा नेपालीमा राख्दा अक्षर बिग्रिन्छ एपमा
+  technical -> unknown: site down xa ki kya ho
+  product_info -> unknown: नेपाली कम्पनीको हो कि चाइनाको?
+  unknown -> product_info: sagarmatha ko uchai kati ho
+
+===== mixed.txt, 36 messages =====
+  words                35/36 (97.2%), macro F1 0.972
+  letters              36/36 (100.0%), macro F1 1.000
+  simplified letters   35/36 (97.2%), macro F1 0.972
+  both                 35/36 (97.2%), macro F1 0.972
+The web page (simplified letters, 'not sure' below 0.35)
+  right group     31/32 (96.9%)
+  said 'not sure' 0/32 (0.0%)
+  wrong group     1/32 (3.1%)
+  unrelated messages refused 4/4 (100.0%)
+Mistakes
+  payment -> technical: cash on delivery huncha ki hudaina
+
+===== nepali.txt, 36 messages =====
+  words                26/36 (72.2%), macro F1 0.725
+  letters              31/36 (86.1%), macro F1 0.856
+  simplified letters   30/36 (83.3%), macro F1 0.828
+  both                 31/36 (86.1%), macro F1 0.856
+The web page (simplified letters, 'not sure' below 0.35)
+  right group     28/32 (87.5%)
+  said 'not sure' 2/32 (6.2%)
+  wrong group     2/32 (6.2%)
+  unrelated messages refused 3/4 (75.0%)
+Mistakes
+  order_status -> unknown: सामान लिएर आज कोही आउँदै हुनुहुन्छ?
+  payment -> refund: घरमा सामान ल्याएपछि पैसा दिए हुन्छ?
+  technical -> cancel_order: अर्डर गर्ने बटनले काम गरेन
+  talk_to_person -> unknown: कार्यालय कहाँनेर पर्छ
+  unknown -> technical: मलाई गीत गाउन आउँदैन

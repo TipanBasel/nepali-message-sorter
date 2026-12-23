@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nepali Message Sorter</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Nepali Message Sorter</h1>
+  <p class="soft">Finds what a customer wants. Write in Nepali, English or a mix, with any spelling.
+    <span class="nepali">ग्राहकले के चाहेको हो, पत्ता लगाउँछ। नेपाली, अंग्रेजी वा मिसाएर लेख्नुहोस्।</span></p>
+  <form id="form">
+    <label for="message">Customer message / ग्राहकको सन्देश</label>
+    <textarea id="message" rows="3" maxlength="500" required
+      placeholder="password birsiyo , k garney"></textarea>
+    <button class="primary">Sort / छुट्याउनुहोस्</button>
+  </form>
+  <div id="examples"><span class="soft">Try one:</span></div>
+  <p id="problem" role="alert" hidden></p>
+
+  <section id="result" aria-live="polite" hidden>
+    <h2 id="group"></h2>
+    <p id="action"></p>
+    <h3>Words that helped / सहयोग गरेका शब्द</h3>
+    <p id="words"></p>
+    <p class="soft">The model reads it as: <span id="simplified"></span></p>
+    <h3>Best three guesses / मुख्य तीन अनुमान</h3>
+    <ol id="others"></ol>
+    <h3>Is this right? / के यो सही हो?</h3>
+    <div id="feedback">
+      <button type="button" id="yes">Yes / हो</button>
+      <label>No, it should be / होइन, यो हो <select id="choice"></select></label>
+      <button type="button" id="no">Save / राख्नुहोस्</button>
+    </div>
+    <p id="saved" role="status"></p>
+    <p class="soft">Your answer and the message are saved only on this computer, to improve the
+      model later.</p>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

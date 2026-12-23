@@ -1,0 +1,958 @@
+# Practice messages. One message on each line, below the name of its group.
+# Add your own: many spellings, Nepali script, Roman letters and English mixed together.
+
+[order_status]
+mero order kaha pugyo
+mero order kahile aauxa
+मेरो अर्डर कहाँ पुग्यो?
+मेरो सामान कहिले आउँछ?
+saman kahile aaipugxa
+delivery kahile hunxa
+delivery kina dhilo bhayo
+डेलिभरी किन ढिलो भएको?
+parcel aayo ki aayena
+mero parcel kata xa ahile
+where is my order
+when will my order arrive
+order status k xa
+अर्डरको अवस्था के छ
+सामान पठाउनुभयो कि छैन?
+aaja delivery hunxa ki bholi
+आज डेलिभरी हुन्छ कि भोलि?
+order track kasari garne
+tracking number dinus na
+ट्र्याकिङ नम्बर दिनुहोस्
+mero saman aajha samma aaipugeko chaina
+मेरो सामान अहिलेसम्म आइपुगेको छैन
+delivery boy kahile aauxa
+kati din lagxa saman aauna
+सामान आउन कति दिन लाग्छ
+order shipped bhayo?
+hijo aaunu parne saman khai
+हिजो आउनुपर्ने सामान खै
+mero order dispatch bhayo ki nai
+butwal ma kahile samma pugxa
+बुटवलमा कहिलेसम्म पुग्छ
+order 4521 ko khabar k xa
+package not delivered yet
+saman bato mai xa ki pugyo
+पार्सल कता छ अहिले
+kina yeti dhilo saman aauna
+delivery ko lagi kati kurnu parxa
+
+[cancel_order]
+mero order cancel garidinus
+order cancel garnu paryo
+मेरो अर्डर रद्द गरिदिनुहोस्
+अर्डर क्यान्सल गर्नु पर्‍यो
+order cancel kasari garne
+अर्डर कसरी रद्द गर्ने?
+please cancel my order
+i want to cancel the order
+malai yo order chahidaina cancel gara
+मलाई यो अर्डर चाहिएन
+galti le order bhayo
+गल्तीले अर्डर भयो
+order cancel garna milxa
+के अर्डर रद्द गर्न मिल्छ
+अब सामान चाहिएन
+अर्डर हटाइदिनुहोस्
+2 ota order bhayexa euta cancel gardinus
+cancel my order before shipping
+cancel button kaha xa
+रद्द गर्ने बटन कहाँ छ
+galat saman order garexu cancel gardinus
+गलत सामान अर्डर गरेछु
+man badliyo order nagarne
+order cancel bhayo ki bhayena
+अर्डर रद्द भयो कि भएन
+arkai pasal bata kine, cancel garidinu
+cancel garna chahanxu
+रद्द गर्न चाहन्छु
+bholi aaune order cancel garnus
+
+[refund]
+mero paisa kahile firta hunxa
+मेरो पैसा कहिले फिर्ता हुन्छ?
+refund aayena
+रिफन्ड आएन
+i want a refund
+where is my refund
+saman firta garna milxa
+सामान फिर्ता गर्न मिल्छ?
+saman bigreko xa paisa firta dinus
+सामान बिग्रेको छ पैसा फिर्ता दिनुहोस्
+galat saman aayo refund garidinus
+गलत सामान आयो रिफन्ड गरिदिनुस्
+return kasari garne
+सामान कसरी फिर्ता गर्ने
+saman farkaune ho
+सामान फर्काउने हो
+return gareko saman ko paisa aayena
+फिर्ता गरेको सामानको पैसा आएन
+refund ko lagi kati din lagxa
+रिफन्ड हुन कति दिन लाग्छ
+mero refund status k xa
+paisa wapas garidinus
+पैसा फर्काइदिनुहोस्
+size milena return garxu
+साइज मिलेन फिर्ता गर्छु
+रद्द गरेको अर्डरको पैसा फिर्ता आएन
+refund bank ma aauxa ki esewa ma
+refund process k ho
+kharab saman pathaunu bhayo paisa firta garnus
+खराब सामान पठाउनुभयो पैसा फिर्ता गर्नुस्
+exchange garna milxa ki refund matra
+return policy k xa
+फिर्ता गर्ने नियम के छ
+
+[payment]
+esewa bata tirna milxa
+ईसेवाबाट तिर्न मिल्छ?
+khalti le payment garna milxa
+खल्तीबाट भुक्तानी गर्न मिल्छ
+cash on delivery xa
+क्यास अन डेलिभरी छ?
+payment bhayena
+भुक्तानी भएन
+payment failed bhayo
+double payment bhayo
+दुई पटक पैसा काटियो
+how can i pay
+payment kasari garne
+भुक्तानी कसरी गर्ने
+कार्डबाट तिर्न मिल्छ
+bank transfer garna milxa
+बैंक ट्रान्सफर गर्न मिल्छ
+payment gare tara pending dekhauxa
+पैसा तिरें तर पेन्डिङ देखाउँछ
+bill chahiyo
+बिल चाहियो
+vat bill pathaidinus
+भ्याट बिल पठाइदिनुहोस्
+qr code bata tirna milxa
+क्युआर कोडबाट तिर्न मिल्छ
+paisa tireko receipt dinus
+payment not successful but money deducted
+maile paisa pathaye pugyo ki nai
+मैले पैसा पठाएँ पुग्यो कि नाई
+emi ma kinna milxa
+किस्तामा किन्न मिल्छ
+mobile banking bata payment gare
+esewa ma paisa katiyo order dekhaudaina
+
+[technical]
+app ma error aauxa
+एपमा एरर आउँछ
+website chalena
+वेबसाइट चलेन
+website dherai slow xa
+app crash hunxa
+app is not working
+website is not opening
+photo dekhaudaina
+फोटो देखाउँदैन
+button thichda kei hudaina
+page load hudaina
+पेज लोड हुँदैन
+app hang bhayo
+एप ह्याङ भयो
+एप डाउनलोड भएन
+app update garda error aayo
+एप अपडेट गर्दा एरर आयो
+search le kaam gardaina
+सर्चले काम गर्दैन
+screen kalo matra aauxa
+cart ma saman add hudaina
+कार्टमा सामान थपिँदैन
+नोटिफिकेसन आउँदैन
+app chaldai chaldaina
+something went wrong bhanxa
+server error dekhauxa
+सर्भर एरर देखाउँछ
+naya version ma app chaldaina
+page khali dekhinxa
+पेज खाली देखिन्छ
+order garne page ma error aayo
+app install garna milena
+
+[account]
+पासवर्ड बिर्सें
+password kasari change garne
+पासवर्ड कसरी बदल्ने
+login garna sakina
+लगइन गर्न सकिनँ
+login bhayena
+लगइन भएन
+otp aayena
+ओटीपी आएन
+ओटीपी कोड आउँदैन
+i forgot my password
+cannot login to my account
+खाता कसरी बनाउने
+खाता हटाउनु छ
+mobile number change garnu paryo
+मोबाइल नम्बर बदल्नु पर्‍यो
+इमेल बदल्न मिल्छ
+mero account lock bhayo
+account hack bhayo
+मेरो खाता ह्याक भयो
+प्रोफाइलमा नाम कसरी बदल्ने
+address change garnu xa
+ठेगाना बदल्नु छ
+reset password link aayena
+पासवर्ड रिसेट लिङ्क आएन
+naya account kholnu paryo
+wrong password bhanxa
+पासवर्ड गलत भन्छ
+खाता प्रमाणित कसरी गर्ने
+sign up hudaina mero number le
+purano account ma login garna milena
+kasaile mero account chalayo
+
+[product_info]
+yo saman ko price kati ho
+यो सामानको मूल्य कति हो
+yo stock ma xa
+यो स्टकमा छ?
+kun kun color ma painxa
+कुन कुन रङमा पाइन्छ
+size kati kati xa
+साइज कति कति छ
+discount xa
+छुट छ?
+is this available
+what is the price of this phone
+यो ओरिजिनल हो?
+aru color xa
+अरू रङ छ?
+xl size painxa
+एक्सएल साइज पाइन्छ
+sabai bhanda sasto kun ho
+सबैभन्दा सस्तो कुन हो
+offer k xa aaja
+आज के अफर छ
+quality kasto xa
+गुणस्तर कस्तो छ
+yo kapada cotton ho
+यो कपडा कटन हो
+battery kati tikxa
+ब्याट्री कति टिक्छ
+phone ko storage kati xa
+फोनको स्टोरेज कति छ
+delivery charge kati ho
+डेलिभरी चार्ज कति हो
+naya model kahile aauxa
+नयाँ मोडल कहिले आउँछ
+yo jutta ko daam kati
+यो जुत्ताको दाम कति
+yo ra tyo ma k farak xa
+यसको वजन कति छ
+
+[talk_to_person]
+मान्छेसँग कुरा गर्नु छ
+कस्टमर केयरको नम्बर दिनुहोस्
+i want to talk to a human
+connect me to an agent
+staff sanga kura garauanus
+कर्मचारीसँग कुरा गराउनुहोस्
+malai call garnus
+मलाई फोन गर्नुहोस्
+phone number dinus na
+फोन नम्बर दिनुस् न
+koi manche xa
+कोही मान्छे छ?
+agent sanga jodidinus
+एजेन्टसँग जोडिदिनुहोस्
+manager lai bolaunus
+म्यानेजरलाई बोलाउनुस्
+bot sanga kura gardina
+बोटसँग कुरा गर्दिनँ
+real manche chahiyo
+tapai ko office kaha xa
+तपाईंको अफिस कहाँ छ
+office kati baje khulxa
+हेल्पलाइन नम्बर के हो
+phone uthaunu hudaina kina
+फोन किन उठाउनुहुन्न
+sir sanga kura garna milxa
+सरसँग कुरा गर्न मिल्छ
+support team lai kura garnu paryo
+सपोर्ट टिमसँग कुरा गर्नु पर्‍यो
+live chat ma manche xa
+gunaso garnu xa kasalai bhanne
+गुनासो कसलाई गर्ने
+
+[unknown]
+hello
+namaste
+नमस्ते
+k xa khabar
+के छ खबर
+timro naam k ho
+तिम्रो नाम के हो
+aaja kati gate ho
+आज कति गते हो
+khana khayau
+खाना खायौ?
+good morning
+thank you
+dhanyabad
+धन्यवाद
+football kahile xa
+फुटबल कहिले छ
+malai nindra lagyo
+मलाई निद्रा लाग्यो
+joke sunau na
+चुट्किला सुनाऊ
+काठमाडौंमा पानी पर्‍यो
+exam kasto bhayo
+परीक्षा कस्तो भयो
+qwerty
+aaa bbb
+movie herna jane
+फिल्म हेर्न जाने
+nepal ko pradhanmantri ko ho
+i love you
+ma ghar jadai xu
+garmi kasto badheko aaja
+बाहिर हावा चलिरहेको छ
+aama lai sanchai xa
+म ठिक छु
+thik xa bye
+hunxa hunxa
+हुन्छ ल
+la ta ni
+haha
+wow
+lol
+huss
+subha prabhat
+नेपालमा कति जिल्ला छन्
+pokhara kati tadha xa
+पानी किन नीलो देखिन्छ
+taxi kaha bata chadhne
+कलेज कहिले खुल्छ
+class kati baje suru hunxa
+gharko kaam gardai xu
+मेरो साथी आज आएन
+chiya khane ho
+birthday kahile ho timro
+play some music
+tell me a story
+what is the weather today
+translate this sentence
+2 plus 2 kati hunxa
+sun ko bhau kati pugyo
+आजको राशिफल सुनाऊ
+messi ramro ki ronaldo
+चुनाव कहिले हुन्छ
+lkjh
+...
+
+# Longer and messier messages
+
+[order_status]
+asti nai magako saman ho ajhai haat parena
+dhangadhi pathako saman pugyo bhanne khabar aayena
+सामान बोकेर मान्छे कहिले आउँछ घरमा
+kitab order gareko thiye, kaha pugyo hola
+हजुर मेरो पार्सल कुन ठाउँमा छ बुझिदिनुस्
+saman niskeko xa ki xaina store bata
+track garda kei pani dekhaudaina parcel ko
+2 din ma pugxa bhanya hoina ra, 6 din bhaisakyo
+my package is late, when will it reach dharan
+saman lina ko aaune ho ra kun time ma
+ढुवानी भयो कि भएन थाहा पाउन सकिन्छ
+aaja aauna parne parcel aauxa ta?
+delivery bhayo bhanera dekhauxa tara saman aako xaina
+tyo juice mixer pathaunu bhayo?
+bihe agadi pugnu parne saman, time ma aauxa?
+कुरिराखेको छु सामान, कति बेला पुग्छ
+shipping ma xa bhanxa 4 din dekhi
+
+[cancel_order]
+tyo saman ta chahine raina raixa, order hataidinu
+अर्डर गरिसकेको थिएँ तर अब नलिने भएँ
+baba le hudaina bhannu bhayo, cancel gardinus na
+dont ship it please, i changed my mind
+haina haina tyo order chahiyena, rokidinus
+पठाउन बाँकी छ भने नपठाउनुस् न
+bhulera order thichexu, hataune kasari
+yo wala order nachahiyeko, delete garidinus
+sathi le gift diyo tei saman, aba mero order cancel
+अर्को साइज चाहिएको थियो, यो अर्डर खारेज गरिदिनुस्
+aaile paisa xaina, order pachi garxu, yo cancel
+मेरो भाइले खेल्दाखेल्दै अर्डर गरेछ, रद्द गर्नुस्
+cancel request pathako thiye, cancel bhayo?
+3 wata ma 1 ta cancel garna milxa ki sabai garnu parxa
+saman hidisakyo bhane pani cancel hunxa
+address galat paryo, yo order cancel garera feri garxu
+अर्डर फिर्ता लिन चाहन्छु, नपठाउनु होला
+
+[refund]
+return gareko 1 mahina bhaisakyo paisa khoi
+पैसा फिर्ता हाल्दिन्छु भनेको होइन? खै त
+bigreko mixer aayo, paisa farkaidinus
+kapada ko rang arkai aayo, malai refund dinus
+raqam farkaunu parne ho tapai le malai
+मैले सामान बुझाइसकें, अब पैसा कहिले दिनुहुन्छ
+adha matra paisa firta aayo, baki kahile
+पुरानो सामान पठाइदिनुभयो, मलाई मेरो पैसा चाहियो
+order cancel bhayo tara paisa firta bhayena
+saman ma pwal thiyo, pathaidinxu paisa dinu
+i returned the item last week, still no refund
+farkauna ko lagi kaha lagnu parxa saman
+kati din bhitra return garna painxa
+seal khuleko saman return hunxa?
+paisa khalti ma firta garidinu na, bank ma hoina
+wrong product delivered, return and refund please
+फिर्ता लिन मान्छे आउँछ कि म आफैं ल्याउनुपर्छ
+
+[payment]
+paisa tirepachi feri tira bhanxa, k garne
+तिरेको पैसा तपाईंकोमा देखिएन रे
+online tirna milena, haat ma dinxu paisa
+esewa ma 1500 katyo, tapai ko app ma aayena
+kun kun bank bata tirna milxa
+कति किस्तामा तिर्न पाइन्छ मोबाइल
+transaction failed bhanxa tara balance ghatyo
+invoice pathaidinu office lai chahiyeko
+credit card chalxa yaha
+भुक्तानी भएको प्रमाण चाहिन्छ
+advance kati tirnu parxa order garna
+imepay bata pathauna milxa
+rasid ma company ko naam rakhna milxa?
+paisa gayo ki gayena thaha bhayena
+दुईपटक तिरेछु, हेरिदिनुस्
+nagad matra ho ki online pani tirna milxa
+otp halepachi payment atkyo
+my payment is stuck on processing
+
+[technical]
+mobile ma khulxa tara laptop ma site khuldaina
+एप चलाउँदा मोबाइल नै तात्छ र रोकिन्छ
+order thichda ghumeko ghumei garxa
+video chaldaina product ko
+साइट खोल्दा अर्कै पेज आउँछ
+filter garne thau ma click hudaina
+app ko font dherai sano dekhiyo, milena
+लोड हुन धेरै समय लाग्छ, अड्किन्छ
+black screen aayera back hunxa
+कार्ट आफै खाली हुन्छ बारम्बार
+net ramro xa tara app offline bhanxa
+the app keeps freezing on my phone
+install garda parsing error bhanxa
+map ma location tipdaina
+review lekhna khojda submit hudaina
+एपले मेसेज देखाउँदैन, के बिग्रियो
+link thichda 404 aauxa
+
+[account]
+number badliyo mero, purano ma otp janxa
+लगइन गर्दा कोड पठाउँछ तर आउँदैन
+username birsiye ki k ho, khulena
+profile ko photo ra naam milauna paryo
+मेरो खाता अरूले प्रयोग गर्‍यो जस्तो छ, सुरक्षित गर्नुस्
+गुगलबाट लगइन गर्न मिल्छ?
+password rakhda hudaina bhanxa, 8 ota akshar xa
+account block kina gareko mero
+अब यो खाता चाहिएन, मेटाइदिनुस्
+my account is locked after wrong password
+naya sim ma otp sarna paryo
+email galat haleko raixu register garda
+ठेगाना पुरानै देखाउँछ प्रोफाइलमा, फेर्नु छ
+logout bhayo afai, pasna sakina
+verification code dherai choti magyo tara aayena
+password reset garera ni chirna mildaina
+
+[product_info]
+yo bag ma laptop attauxa
+यो जुत्ता कति नम्बरसम्म आउँछ
+baluwa kati watt ko ho
+sasto ma arko kun ramro xa
+tyo kurta seto ma xaina?
+दुई साल वारेन्टी हो कि एक
+yo cream chala lai ramro ho
+free delivery kati samma kinda hunxa
+के यो चिनियाँ सामान हो
+dusk ma ali kam gardinu na daam
+यो टिभी कति इन्चको हो
+ghadi ma pani pasyo bhane bigrinxa
+sabai color ko eutai mulya ho
+does this phone support 5g
+kun chai tikau hunxa yi dui madhye
+नयाँ स्टक कहिलेसम्म आउने हो
+box bhitra k k aauxa
+tihar offer kahile dekhi suru hunxa
+
+[talk_to_person]
+yo machine sanga hoina, manxe sanga bolna man xa
+कार्यालयको ठेगाना र नम्बर पाऊँ
+sidhai phone ma bujhna paye hunthyo
+tapai haru madhye kohi online hunuhunxa
+मेरो समस्या अलि लामो छ, फोन गरिदिनु हुन्छ?
+owner sanga bhetna paye hunthyo
+speak to a real person please
+tapai ko jawaf bujhina, arko manxe lai dinus
+customer service le phone uthayena bihana dekhi
+जिम्मेवार मान्छेसँग कुरा गराउनुस्
+showroom kaha xa, aayera bhetxu
+कति बजेसम्म फोन गर्न सकिन्छ
+operator lai jodnu
+gunaso sunne koi xa
+staff ko number chahiyo malai
+एकजना कर्मचारी पठाइदिनुस्
+bot haina, sachikai ko manxe
+
+[unknown]
+timi kun class ma padhxau
+आज निकै थाकियो
+election ma kasle jitla
+momo kasari banaune
+हिमाल हेर्न कहाँ जाने
+barsa kahile suru hunxa
+kati ramro photo
+english ma yeslai k bhanxa
+तिम्रो घर कहाँ हो
+bhok lagyo
+guitar sikna man xa
+how old are you
+भारत र नेपालको खेल कहिले हो
+visa apply kasari garne japan ko
+hospital kun najik xa
+kasto boring din
+
+# Short, common messages
+
+[order_status]
+order gareko 5 din bhayo ajhai aayena
+अर्डर गरेको पाँच दिन भयो अझै आएन
+saman pathaunu bhayo ki chaina
+delivery wala ko phone aayena, saman kata pugyo thaha xaina
+
+[cancel_order]
+aba saman chahiyena
+hijo gareko order cancel gardinu
+हिजो गरेको अर्डर रद्द गरिदिनुस्
+order rokna milxa
+अर्डर रोक्न मिल्छ?
+yo order banda gardinus
+order 77812 cancel please
+saman napathaunus
+सामान नपठाउनुहोस्
+order hataidinus
+दुईटा अर्डर भएछ एउटा रद्द गर्नुस्
+maile order cancel gare tara bhayena
+
+[refund]
+paisa firta chahiyo
+पैसा फिर्ता चाहियो
+refund kahile aauxa
+futeko saman aayo farkaunu paryo
+टुटेको सामान आयो फिर्ता गर्नु पर्‍यो
+money back please
+cancel gareko paisa firta aayena
+मन परेन भने फर्काउन मिल्छ?
+
+[payment]
+भुक्तानी असफल भयो
+paisa katyo tara order bhayena
+पैसा काटियो तर अर्डर भएन
+card bata tirna milxa
+पैसा तिरेको रसिद दिनुहोस्
+saman aayepachi paisa tirna milxa
+सामान आएपछि पैसा तिर्न मिल्छ
+
+[technical]
+app khuldaina
+एप खुल्दैन
+वेबसाइट धेरै ढिलो छ
+बटन थिच्दा केही हुँदैन
+app download bhayena
+app afai banda hunxa
+एप आफै बन्द हुन्छ
+स्क्रिन कालो मात्र आउँछ
+notification aaudaina
+update gar bhanxa, update garda ni hudaina
+
+[account]
+email change garna milxa
+मेरो खाता बन्द भयो
+password birse
+otp code aaudaina
+account kasari banaune
+account delete garnu xa
+profile ma naam change kasari garne
+नयाँ खाता खोल्नु पर्‍यो
+account verify kasari garne
+dui ta account bhayexa, euta hataidinu
+khata kholna nagarikta chahinxa?
+
+[product_info]
+वारेन्टी कति वर्षको छ
+warranty kati barsa ko xa
+kati parxa
+कति पर्छ
+yo original ho
+stock sakiyo ki xa
+
+[talk_to_person]
+manche sanga kura garnu xa
+customer care ko number dinus
+साँच्चैको मान्छे चाहियो
+अफिस कति बजे खुल्छ
+helpline number k ho
+please call me
+kasailai bhetera kura garna milxa
+कसैलाई भेटेर कुरा गर्न मिल्छ
+viber ma kura garna milxa kasai sanga
+
+[unknown]
+kathmandu ma pani paryo
+सन्चै हुनुहुन्छ?
+hajur lai kasto xa
+ok
+tihar ko subhakamana
+तिमी कहाँ छौ
+
+# These were the first test. Its mistakes were studied, so it could not be a test any more.
+
+
+[order_status]
+hajur maile aaitabar ko din euta jutta magako thiye tyo aaja samma aipugena ni
+delivery wala dai le phone nai garnu bhako chaina, saman kata harayo
+Tracking ma 3 din dekhi eutai thau dekhairako xa
+भोलि दशैं हो, त्यो भन्दा अगाडि सामान हातमा पर्छ कि पर्दैन?
+parcel pokhara pugyo ki kathmandu mai cha hola
+हिजो आइपुग्छ भन्नुभएको थियो तर अहिलेसम्म केही खबर छैन
+still waiting for my package yaar, kati din lagne ho
+mero saman niskiyo ki nai godam bata
+अर्डर गरेको हप्ता दिन भइसक्यो, कता पुग्यो बुझिदिनुस् न
+bholi ghar ma hunna, saman aaja nai aaune ho ki haina
+
+[cancel_order]
+galti le duita order gayexa, euta hataidinus na
+अब त्यो सामान लिने मन छैन, नपठाउनुहोला
+bhai le tha nadii order gareko raixa, please dont send it
+Pasal mai kinisake, online ko chai rokdinu
+मैले गरेको अर्डर फिर्ता लिन मिल्छ? अझै पठाएको छैन भने
+order radda garne button nai bhetina
+wrong size select garexu, yo order hataera naya garxu
+हजुर त्यो अर्डर अहिलेलाई बन्द गरिदिनुस्, पछि गरौंला
+maile hijo raati gareko order cancle hunxa?
+saman napathaunu hai, plan change bhayo
+
+[refund]
+saman farkaeko 10 din bho khai ta mero rakam
+फुटेको सामान आयो, मेरो पैसा फिर्ता चाहियो
+return ta gare tara esewa ma kei aako chaina
+kati din ma paisa mero khata ma farkinxa
+Saman man parena, farkayera paisa lina milxa ki mildaina
+सामान फर्काएपछि रकम कहिले पाइन्छ होला?
+I want my money back, dami saman pathayo tapai haru le
+cancel gareko order ko paisa ajhai fera aayena
+मलाई साटेर अर्को चाहिँदैन, पैसा नै फिर्ता दिनुस्
+refund bhayo bhanne msg aayo tara bank ma chaina
+
+[payment]
+khalti bata tirda paisa katyo tara order chai bhayena
+के म सामान हातमा परेपछि मात्र पैसा तिर्न सक्छु?
+do choti paisa kateko dekhauxa mero bank le
+visa card le tirna milxa ki nai yaha
+पैसा तिरेको रसिद चाहियो अफिसमा बुझाउन
+connect ips bata pathako, tapai lai aayo?
+esewa le successful bhanxa tara tapai ko ma unpaid dekhauxa
+kista ma tirne suvidha xa ki
+भुक्तानी गर्दा बारम्बार असफल भयो भन्छ
+qr pathaidinus na ma ahile tirdinxu
+
+[technical]
+app kholna khojyo ki afai banda hunxa
+वेबसाइट एकदमै ढिलो चल्छ, फोटो नै देखिँदैन
+naya update garepachi ta kei thichda ni kaam gardaina
+cart ma halna khojda error 500 bhanxa
+सेतो स्क्रिन मात्र आउँछ, के गर्ने होला
+search ma je lekhe pani kei aaudaina
+Mero iphone ma ta app download nai hudaina
+बटन थिच्छु तर केही हुँदैन
+page load bhako bhayei garxa, khuldai khuldaina
+notification aaudaina app bata, setting on nai xa
+
+[account]
+otp aaudai aaudaina ma kasari bhitra jane
+पुरानो नम्बर हरायो, नयाँ नम्बर राख्न मिल्छ?
+password birsiye, email ma ni kei aayena
+mero id kasaile chalairako jasto lagxa
+मेरो नाम गलत परेछ प्रोफाइलमा, सच्याउन कहाँ जाने
+login garda invalid user bhanxa jaile pani
+naya khata kholna k k chahinxa
+मेरो खाता लक भयो, खोलिदिनुस् न
+ghar ko thegana change garnu paryo mero profile ma
+i want to delete my account, kasari garne
+
+[product_info]
+yo mobile ko warranty kati samma ko ho
+यो ज्याकेट रातो रङमा पाइन्छ कि पाइँदैन?
+size 42 xa ki sakiyo
+Laptop ko ram kati gb ko ho hajur
+दशैंमा केही छुट आउँछ कि?
+yo original ho ki copy
+कति पर्छ यो घडीको?
+photo ma dekhako jastai hunxa ki farak
+stock ma kahile aauxa feri tyo jhola
+यो फ्रिजले बिजुली कति खान्छ
+
+[talk_to_person]
+tapai robot ho? malai manche sanga kura garnu xa
+कसैले फोनमा कुरा गर्न मिल्छ?
+yo bot le bujhdaina, staff lai dinus na
+customer care ko number pathaidinu
+तपाईंहरूको अफिस कति बजे खुल्छ, कसैलाई भेट्नु पर्‍यो
+manager sanga kura garauna saknu hunxa?
+please call me back, chat le bhayena
+मलाई साँच्चैको मान्छेसँग जोडिदिनुस्
+koi hunuhunxa? ma sanga ek chin kura garnus na
+helpline ma phone garda uthaudaina, arko number xa?
+
+[unknown]
+aaja mausam kasto xa
+नेपालको राजधानी कुन हो?
+hahaha kya ramailo
+momo khana jaam na
+भोलि स्कुल बिदा छ कि छैन
+who won the match yesterday
+timi lai kasto xa
+मलाई एउटा कविता सुनाऊ न
+ok ok thik xa
+bus kati baje xutxa pokhara jane
+asdfgh
+जन्मदिनको शुभकामना
+yo geet kasle gako ho
+के खानुभयो आज
+hmm
+physics ko homework garideu na
+
+# English
+
+[order_status]
+my order has not come yet
+where is my package now
+when will it be delivered
+is my order on the way
+the delivery is late
+how many more days until my parcel gets here
+i ordered last monday and still nothing
+can you check the status of my order
+has it been shipped
+track my parcel please
+what time will the delivery person arrive
+my order says delivered but i did not get it
+why is my delivery taking so long
+still have not received my things
+
+[cancel_order]
+i do not want this order anymore
+please cancel it
+cancel order number 4432
+i changed my mind about the order
+can i still cancel my order
+stop my order before it ships
+i ordered the wrong thing, cancel it please
+i made a duplicate order, remove one
+how can i cancel
+do not deliver it, i do not want it
+remove my order
+is it too late to cancel
+i placed this order by accident
+i bought it from another shop so cancel this
+
+[refund]
+give me my money back
+i want to return this product
+the item is damaged, i need a refund
+you sent me the wrong item
+it does not fit, i want to send it back
+when will i receive my refund
+i returned it but the refund has not come
+how do i return an item
+what is your return policy
+the quality is bad, i want to return it
+it stopped working after one day, refund me
+can i exchange it for another one
+my refund is late
+it came broken
+
+[payment]
+how do i pay
+can i pay with cash when it arrives
+which payment methods do you accept
+my payment failed
+money was taken from my bank but there is no order
+i paid but it says unpaid
+the payment is not going through
+can i pay by card
+i need a receipt for my payment
+you charged me two times
+can i pay in installments
+is my payment confirmed
+do you accept bank transfer
+i need a bill for my office
+
+[technical]
+the website is down
+the app does not open
+i get an error message
+the page is not loading
+the button does not work
+your app is very slow
+the app crashes when i open it
+pictures do not show
+search is not working
+the screen goes white
+i cannot add anything to my cart
+the app stopped working after the update
+the site keeps freezing
+i am not able to install the app
+
+[account]
+i forgot my password
+how do i reset my password
+i cannot log in
+i did not get the otp code
+my account is blocked
+change my phone number please
+how can i change my email
+i want to change my address
+how do i create an account
+please delete my account
+somebody hacked my account
+it says my password is wrong
+the login code is not coming
+i want to change the name on my profile
+
+[product_info]
+what is the price
+how much is it
+is this in stock
+do you have a bigger size
+which colors are there
+does it have a warranty
+is this product original
+is there any discount
+what is it made of
+when will it be back in stock
+how big is it
+how much is delivery
+does it come with a charger
+is this good for children
+
+[talk_to_person]
+i want to talk to a person
+can i speak to an agent
+connect me with customer service
+give me your phone number
+please call me
+are you a robot
+i do not want to chat with a bot
+let me talk to the manager
+where is your shop
+what time do you open
+how can i contact you
+i need help from a human
+can someone help me
+i want to make a complaint
+
+[unknown]
+how are you
+what is your name
+good night
+see you tomorrow
+what day is it today
+who is the president of america
+i am hungry
+i like this song
+it is raining here
+happy birthday
+what is the capital of france
+let us play a game
+do my homework
+how do i cook rice
+nice to meet you
+yes
+no
+
+# Free spelling: garney, kaile, cha, vayo
+
+[order_status]
+order kaile aaucha
+saman ahiley samma ayena, k vako
+mro order kta pugyo
+delivery vayena ajhai
+parcel auna kti din lagcha
+order ko status herdinu na plz
+
+[cancel_order]
+order cancel garney kasari
+order cancel grnu paryo
+yo order chaidaina cancel gardey
+cancel garna mancha, k garney
+mistake vayo order cancel plz
+order cancel vayo ki vayena
+
+[refund]
+refund kaile auncha
+return kasari garney
+paisa firta garney ki nagarney
+saman kharab ayo, k garney aba
+refund paina k garney
+wrong item ayo return garchu
+
+[payment]
+payment kasari garney
+payment vayena k garney aba
+esewa le tirna milcha ki mildaina
+paisa kattiyo tara order vayena
+bill pathaunu na plz
+khalti bata pay garda fail vayo
+
+[technical]
+app chaldaina k garney
+app khulena k garney hola
+website khulena mero ma
+error aucha order garda
+app update garda pani milena k garney
+photo aaudaina kina hola
+
+[account]
+password birse k garney
+password birsiyo aba kasari kholney
+login vayena k garney
+otp ayena k garney
+account kasari kholney
+password change garney tarika k ho
+number harayo, login kasari garney
+
+[product_info]
+price kati ho yesko
+yo cha ki sakyo
+color kun kun cha hola
+discount dinu huncha ki hudaina
+kun size linu parcha k garney
+yo ramro cha ta quality
+
+[talk_to_person]
+manche sanga kura garney
+kasari contact garney tapai harulai
+phone number dinu na plz
+call garnu na ek choti
+staff sanga kura garauney ho
+kosaile help garnu na plz
+
+[unknown]
+k garney bore vayo
+k gardai cha hajur
+kasto cha khabar bro
+ghumna janey ho
+aja k khaney
+malai ta alchi lagyo

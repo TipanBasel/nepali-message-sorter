@@ -1,0 +1,42 @@
+:root { --ink:#1c2b2a; --soft:#566664; --line:#cfd9d7; --back:#f2f6f5; --main:#0f6b5c;
+  --light:#dcefeb; --red:#a92c23; --amber:#7d5200; --amber-back:#fdf3d8; }
+* { box-sizing:border-box; }
+[hidden] { display:none !important; }
+body { margin:0; color:var(--ink); background:var(--back);
+  font:17px/1.5 "Nirmala UI","Noto Sans Devanagari",system-ui,sans-serif; }
+main { max-width:720px; margin:0 auto; padding:32px 20px 60px; }
+h1 { font-size:28px; line-height:1.2; margin:0 0 6px; }
+h2 { font-size:26px; line-height:1.25; margin:0; color:var(--main); }
+h3 { font-size:16px; margin:24px 0 6px; }
+p { margin:6px 0; overflow-wrap:anywhere; }
+.nepali { display:block; }
+h2 .nepali { font-size:19px; font-weight:400; }
+.soft { color:var(--soft); font-size:15px; }
+form { display:grid; gap:8px; margin-top:22px; }
+label { font-weight:600; }
+textarea,select,button { font:inherit; color:inherit; border-radius:6px; }
+textarea { width:100%; padding:12px; border:1px solid #93a5a2; resize:vertical; background:#fff; }
+select { padding:7px; border:1px solid #93a5a2; background:#fff; max-width:100%; }
+button { padding:8px 14px; border:1px solid var(--line); background:#fff; cursor:pointer; }
+button:disabled { opacity:.55; cursor:default; }
+.primary { justify-self:start; padding:10px 20px; background:var(--main); border-color:var(--main);
+  color:#fff; }
+:focus-visible { outline:3px solid #7cc4b7; outline-offset:2px; }
+#examples { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-top:16px; }
+#examples button { padding:5px 10px; font-size:15px; text-align:left; }
+#problem { color:var(--red); }
+#result { margin-top:28px; padding:22px; background:#fff; border:1px solid var(--line);
+  border-radius:8px; }
+#result.unsure h2 { color:var(--amber); }
+#words span { padding:2px 5px; margin-right:3px; border-radius:4px; display:inline-block; }
+#others { list-style:none; margin:0; padding:0; }
+#others li { display:grid; grid-template-columns:190px 1fr 48px; gap:12px; align-items:center;
+  padding:4px 0; }
+.track { height:10px; background:var(--back); border-radius:5px; overflow:hidden; }
+.bar { height:100%; background:var(--main); }
+.number { text-align:right; font-variant-numeric:tabular-nums; }
+#feedback { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+#feedback label { font-weight:400; max-width:100%; min-width:0; }
+#feedback select { width:100%; }
+@media (max-width:520px) { #others li { grid-template-columns:1fr 48px; }
+  .track { grid-column:1 / -1; grid-row:2; } #result { padding:16px; } }

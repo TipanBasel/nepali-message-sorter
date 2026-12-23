@@ -1,0 +1,47 @@
+# Nepali and English together, with free and short spellings.
+# Written before version 2. Never train on these.
+[order_status]
+mero order khoi kaile aucha plz
+delivery kailey hunchha hola bro
+parcel ko location k ho ahiley
+order garya 1 week vaisakyo still ayena
+[cancel_order]
+order cancel garney kasari ho
+mistake le order vayo, cancel gardinu na plz
+malai tyo item chaidaina, order hatau na
+yo order nachahine vo cancel grdinus
+[refund]
+damage product ayo refund chaiyo
+return garney process k hola
+mero money back kaile garnuhuncha
+paisa firta aayena ta sir, 1 week vayo
+[payment]
+esewa bata payment vayena k garney
+paisa katiyo but order confirm vayena
+cash on delivery huncha ki hudaina
+card le pay garna milcha?
+[technical]
+app khuldai khuldaina k garney
+website ma error aairako cha
+photo load hudaina app ma kina hola
+app update garey pachi hang vairako cha
+[account]
+password birsiyo , k garney
+otp nai audaina login kasari garney
+account ma number change garnu paryo k garney
+mero acc hack vayo jasto cha
+[product_info]
+yesko price kati parcha hajur
+black color available cha?
+yo phone ko warranty cha ki chaina
+size L ma pauncha?
+[talk_to_person]
+human sanga kura garna paincha?
+customer care ko contact number dinu na
+malai call garnu na plz
+real person cha koi?
+[unknown]
+k gardai chau bro
+weather kasto cha aja
+good night sabai lai
+movie herna jam na bholi

@@ -1,0 +1,46 @@
+# Written before version 2. Never train on these.
+[order_status]
+Has my parcel left the warehouse yet?
+It has been ten days and nothing has arrived
+Could you tell me where my shoes are right now
+What day will the courier come
+[cancel_order]
+I no longer need this item, please stop it
+Can I call off my order from this morning?
+Please don't send the blue shirt, I bought it by mistake
+How do I cancel something I ordered
+[refund]
+The plate arrived broken and I want my money returned
+How long does it take to get refunded
+I sent the jacket back but got no money
+Can I return this if it doesn't fit?
+[payment]
+I was charged twice for the same thing
+Do you take visa cards
+My transaction was declined, why?
+Please send me the invoice
+[technical]
+The app closes by itself every time
+Your site shows a blank page
+Nothing happens when I tap checkout
+Images are not loading on my phone
+[account]
+I can't remember my password
+The verification code never comes
+How do I update my email address
+Someone else is using my account
+[product_info]
+How much does this watch cost
+Do you have this in black?
+Is it waterproof
+How long is the guarantee
+[talk_to_person]
+Let me speak with somebody real
+Is there a phone number I can call?
+I want to talk to your manager
+Where is your office located
+[unknown]
+What time is it in London
+Good evening everyone
+I am going to sleep now
+Tell me about the moon

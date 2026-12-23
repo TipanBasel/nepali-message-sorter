@@ -1,0 +1,100 @@
+# Exam messages: written before the model was improved, and measured once at the end.
+# Never train on these.
+
+[order_status]
+hijo dekhi kurirako kurei xu saman ko
+दराजको बाकस कहिले हात पर्ला
+rider le address bhetena re, feri kahile aauxa
+Mero order ko update dinu na please
+पार्सल त भैरहवा मै अड्किएको देखाउँछ
+one week bhaisakyo delivery ko atto patto chaina
+आज बेलुकासम्म आइपुग्छ त?
+saman bujhna ghar ma ko basne, kati baje aaunuhunxa
+
+[cancel_order]
+sorry hai order garisake tara chahiyena aba
+बुबाले पहिल्यै किनिसक्नुभयो, अर्डर चाहिँ हटाइदिनु
+Order cancle gardinu hola hajur
+order gareko 10 minute matra bho, rokna milla?
+अर्डर नम्बर १२३४ रद्द गरिपाऊँ
+can u stop my order, i ordered wrong thing
+yo saman aba nachahine bhayo, napathaidinus la
+दोहोरो अर्डर परेछ, एउटा मात्र राख्नुस्
+
+[refund]
+paisa farkaunxu bhanera 2 hapta bhayo
+जुत्ता सानो भयो, फर्काएर पैसा लिन सकिन्छ?
+refund ko paisa kun account ma aauxa
+tuteko cup aayo malai paisa firta chahiyo
+सामान नक्कली रहेछ, रकम फिर्ता गर्नुस्
+return pickup garna kahile aauxan
+half matra refund aayo baki khai
+मेरो रिफन्ड अझै पेन्डिङ किन
+
+[payment]
+paisa duita choti gayo mero khata bata
+इसेवाबाट पैसा गयो तर अर्डर कन्फर्म भएन
+cod garna milxa mero thau ma
+खल्ती कि बैंक, कुनबाट तिर्दा हुन्छ
+Payment garna khojda declined bhanxa
+pan number halera bill banaidinus na
+अलिअलि गरेर महिनैपिच्छे तिर्न पाइन्छ?
+paisa haleko screenshot pathau?
+
+[technical]
+app kholda loading matra bhairakhxa
+तपाईंको साइट मोबाइलमा खुल्दै खुलेन
+photo upload garna milena error aayo
+एप खोल्नासाथ बाहिर फ्याँक्छ
+checkout button le kaam garena
+update garepaxi app jhan slow bhayo
+भाषा नेपालीमा राख्दा अक्षर बिग्रिन्छ एपमा
+site down xa ki kya ho
+
+[account]
+code message ma aaudaina ani login kasari garnu
+पासवर्ड नै याद छैन अब के गर्ने
+mero gmail change bhayo, account ma ni change garna paryo
+जन्ममिति गलत हालेछु खातामा
+facebook bata login garna mildaina?
+अरू कसैले मेरो खाता चलाइरहेको छ
+register garda number already used bhanxa
+khata banda gardinus mero, aba chalaudina
+
+[product_info]
+yo cooker kati litre ko ho
+यो झोलाको भाउ कति होला
+nilo color ma medium size baki xa?
+नेपाली कम्पनीको हो कि चाइनाको?
+headphone ma mic xa ki xaina
+एउटा किन्दा एउटा फ्री अफर अझै छ?
+charger sangai aauxa ki chuttai kinnu parxa
+bacha lai milne size kun ho
+
+[talk_to_person]
+manxe le reply garnu na, auto reply hoina
+तपाईंसँग फोनमै कुरा गर्छु, नम्बर दिनुस्
+tapai haru ko pasal ma aayera kura garna milxa?
+Can someone from your team talk to me
+म्याडमलाई फोन दिनुस् न एकछिन
+malai bujhne manxe lai lagaidinus
+kasle herxa yo page, kura garnu thyo
+टोल फ्री नम्बर छ कि छैन तपाईंहरूको
+
+[unknown]
+la la bholi bhetaula
+दालभात पाक्यो कि
+cricket ma nepal le jityo
+तिमी कति वर्षको भयौ
+sugar le k garxa sarir lai
+write a python program for me
+नयाँ वर्षको शुभकामना सबैलाई
+kati jado bhako aaja
+😂😂😂
+sagarmatha ko uchai kati ho
+आज बजारमा कस्तो भिड
+gana sunnu man lagyo
+fjdksl
+suva ratri
+मेरो दाइको बिहे हो पर्सि
+loksewa ko result kahile aauxa
